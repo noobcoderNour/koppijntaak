@@ -1,0 +1,4 @@
+storage.json
+.venv
+*.pyc
+__pycache__
